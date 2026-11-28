@@ -1,5 +1,5 @@
 /**
- * Onboarding page controller — Tcalm Firefox Extension (v1.1.26).
+ * Onboarding page controller — Tcalm Browser Extension (v1.1.26).
  *
  * The first-install landing page. Opened automatically by the background
  * page on `runtime.onInstalled` (reason === 'install') and reachable

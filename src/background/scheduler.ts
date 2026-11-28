@@ -1,5 +1,5 @@
 /**
- * Alarm scheduler — Tcalm Firefox Extension.
+ * Alarm scheduler — Tcalm Browser Extension.
  *
  * Event-driven replacement for Tcalm's daemon loop. There is no sleeping
  * thread: every future prayer becomes a browser.alarms entry with a

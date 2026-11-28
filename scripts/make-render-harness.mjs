@@ -1,5 +1,5 @@
 /**
- * Popup render-test harness builder — Tcalm Firefox Extension.
+ * Popup render-test harness builder — Tcalm Browser Extension.
  *
  * Prepares a REAL browser render test of the built popup:
  *   1. Copies dist/ to /tmp/tcalm-render-test/

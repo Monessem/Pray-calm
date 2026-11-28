@@ -1,5 +1,5 @@
 /**
- * Solar position mathematics — Tcalm Firefox Extension.
+ * Solar position mathematics — Tcalm Browser Extension.
  *
  * Implements the sun-position algorithm popularized by PrayTimes.org
  * (Meeus-derived low-precision series, accurate to well under one minute for

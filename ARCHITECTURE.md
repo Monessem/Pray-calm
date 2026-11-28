@@ -1,4 +1,4 @@
-# Architecture — Tcalm Firefox Extension
+# Architecture — Tcalm extension
 
 ## Design goals
 

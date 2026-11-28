@@ -1,7 +1,7 @@
 /* eslint-disable no-script-url -- this scanner intentionally MATCHES the
    literal pattern `javascript:` inside its forbidden-pattern regex. */
 /**
- * Security audit — Tcalm Firefox Extension.
+ * Security audit — Tcalm Browser Extension.
  *
  * Automated checks that back up the security claims in SECURITY.md:
  *   1. Forbidden runtime patterns (eval, Function constructor, innerHTML,

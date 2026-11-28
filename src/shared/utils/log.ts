@@ -1,5 +1,5 @@
 /**
- * Namespaced logger with an in-memory ring buffer — Tcalm Firefox Extension.
+ * Namespaced logger with an in-memory ring buffer — Tcalm Browser Extension.
  * Replaces Tcalm's log file (~/.config/tcalm/tcalm.log). The ring is kept
  * only for the lifetime of the background page (not persisted, not sent
  * anywhere); it exists purely to aid debugging via the console.

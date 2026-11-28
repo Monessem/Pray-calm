@@ -1,5 +1,5 @@
 /**
- * Toast alert window page — Tcalm Firefox Extension (v1.1.17).
+ * Toast alert window page — Tcalm Browser Extension (v1.1.17).
  *
  * Deliberately dumb: the background controller (shared/notify/toastWindow.ts)
  * prebuilds every display string and passes them as query parameters, so

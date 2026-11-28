@@ -1,5 +1,5 @@
 /**
- * Nearest-city lookup — Tcalm Firefox Extension.
+ * Nearest-city lookup — Tcalm Browser Extension.
  *
  * Gives the browser-geolocation result a friendly label entirely offline,
  * by matching coordinates against Tcalm's bundled city database.

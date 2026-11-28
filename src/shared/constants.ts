@@ -1,5 +1,5 @@
 /**
- * Calculation method table + defaults — Tcalm Firefox Extension.
+ * Calculation method table + defaults — Tcalm Browser Extension.
  *
  * Method ids intentionally match the Tcalm/Aladhan numbering used by the
  * original project (constants.py::CALCULATION_METHODS, ids 1-15, id 6 unused).

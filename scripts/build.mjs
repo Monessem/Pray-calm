@@ -1,5 +1,5 @@
 /**
- * Build script — Tcalm Firefox Extension.
+ * Build script — Tcalm Browser Extension.
  *
  * Bundles the four entry points with esbuild (background event page,
  * popup, options, content-script media agent), copies static assets,

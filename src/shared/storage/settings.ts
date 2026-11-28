@@ -1,5 +1,5 @@
 /**
- * Settings normalization, validation, import/export — Tcalm Firefox Extension.
+ * Settings normalization, validation, import/export — Tcalm Browser Extension.
  *
  * All unknown settings data (storage, imports, message payloads) is run
  * through normalizeSettings(), which type-checks and clamps every field.

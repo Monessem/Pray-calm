@@ -1,7 +1,7 @@
 {
   "name": "tcalm-firefox",
   "version": "1.1.26",
-  "description": "Tcalm for Firefox — Islamic prayer times, notifications, and media pause in Firefox tabs. Offline, private, bilingual (English / العربية).",
+  "description": "Tcalm for browser — Islamic prayer times, notifications, and media pause in browser tabs. Offline, private, bilingual (English / العربية).",
   "private": true,
   "license": "MIT",
   "type": "module",

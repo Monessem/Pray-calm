@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Tcalm Firefox Extension contributors
+Copyright (c) 2026 Tcalm browser extension contributors
 Portions Copyright (c) 2026 Abdelrahman (Tcalm — https://github.com/abod8639/Tcalm)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -13,7 +13,7 @@ furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 
-Attribution: this Firefox extension is inspired by and derived in spirit from
+Attribution: this browser extension is inspired by and derived in spirit from
 the open-source Tcalm project by Abdelrahman (MIT). The country/city preset
 database, calculation-method list, default configuration, and notification
 strings originate from Tcalm and are reproduced with attribution. Solar

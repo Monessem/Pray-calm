@@ -1,5 +1,5 @@
 /**
- * Media pause controller — Tcalm Firefox Extension (v1.1.26).
+ * Media pause controller — Tcalm Browser Extension (v1.1.26).
  *
  * The honest Firefox-native replacement for Tcalm's playerctl/MPRIS and
  * AppleScript controllers. A WebExtension CANNOT pause desktop apps

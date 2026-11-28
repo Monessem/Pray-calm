@@ -1,5 +1,5 @@
 /**
- * Guaranteed-visible alert window — Tcalm Firefox Extension (v1.1.17).
+ * Guaranteed-visible alert window — Tcalm Browser Extension (v1.1.17).
  *
  * WHY THIS MODULE EXISTS: the owner reported, across every 1.1.x build,
  * "the notification plays a sound but the browser never shows it". Root

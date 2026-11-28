@@ -1,5 +1,5 @@
 /**
- * Time formatting helpers — Tcalm Firefox Extension.
+ * Time formatting helpers — Tcalm Browser Extension.
  *
  * Schedules carry 24-hour "HH:MM" times with Latin digits (Tcalm data
  * parity); the DISPLAY format is a user setting since v1.0.6 — 12-hour

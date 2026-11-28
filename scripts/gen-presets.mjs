@@ -13,7 +13,7 @@ const TARGET = '/home/z/my-project/tcalm-firefox/src/shared/geo/presets.ts';
 const data = JSON.parse(readFileSync(SOURCE, 'utf-8'));
 
 const header = `/**
- * Country & city presets — Tcalm Firefox Extension.
+ * Country & city presets — Tcalm Browser Extension.
  *
  * Data faithfully carried over from the original Tcalm project
  * (tcalm_core/tui.py COUNTRIES_DATA): 16 countries, 80 cities, with the

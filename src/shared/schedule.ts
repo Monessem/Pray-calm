@@ -1,5 +1,5 @@
 /**
- * Schedule construction & navigation — Tcalm Firefox Extension.
+ * Schedule construction & navigation — Tcalm Browser Extension.
  *
  * A DaySchedule is the extension's equivalent of Tcalm's cached
  * "prayer times for today" — computed offline, persisted in storage.local,

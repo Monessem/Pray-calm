@@ -1,4 +1,4 @@
-// ESLint flat config — Tcalm Firefox Extension
+// ESLint flat config — Tcalm browser extension
 // Strict, security-oriented ruleset. `npm run lint` also runs `tsc --noEmit`
 // and scripts/audit.mjs (forbidden-pattern security audit).
 import eslint from '@eslint/js';

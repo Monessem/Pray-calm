@@ -1,4 +1,4 @@
-# Security — Tcalm Firefox Extension
+# Security — Tcalm for browsers 
 
 This extension follows the
 [Mozilla WebExtension security best practices](https://extensionworkshop.com/documentation/develop/build-a-secure-extension/)

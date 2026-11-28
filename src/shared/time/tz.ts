@@ -1,5 +1,5 @@
 /**
- * Timezone utilities — Tcalm Firefox Extension.
+ * Timezone utilities — Tcalm Browser Extension.
  *
  * All zone math goes through Intl (ICU) — the same database Firefox itself
  * uses — so DST transitions are handled exactly as the browser renders them.

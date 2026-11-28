@@ -1,5 +1,5 @@
 /**
- * Background event page — Tcalm Firefox Extension (Manifest V3).
+ * Background event page — Tcalm Browser Extension (Manifest V3).
  *
  * Firefox MV3 background pages are non-persistent: the page suspends when
  * idle and wakes on events. This entry point only wires listeners — all
