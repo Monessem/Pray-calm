@@ -1,5 +1,5 @@
 /**
- * Toolbar badge — Tcalm Firefox Extension.
+ * Toolbar badge — Tcalm Browser Extension.
  *
  * v1.1.6: the badge now shows the NEXT prayer (localized name) instead of a
  * static "OK". The owner reported the v1.1.x badge stuck on "مغرب / Maghrib"

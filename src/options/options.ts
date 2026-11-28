@@ -1,5 +1,5 @@
 /**
- * Options page controller — Tcalm Firefox Extension.
+ * Options page controller — Tcalm Browser Extension.
  *
  * Renders and edits the typed Settings model. Validation happens in
  * shared/storage/settings.ts (normalizeSettings) before anything is saved;

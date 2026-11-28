@@ -1,5 +1,5 @@
 /**
- * i18n service — Tcalm Firefox Extension.
+ * i18n service — Tcalm Browser Extension.
  *
  * Runtime localization for the popup, options page, background notifications
  * and the content-script agent. Supports a live language override (en/ar)

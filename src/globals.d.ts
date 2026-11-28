@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/consistent-type-imports --
    `typeof import()` is the correct pattern for ambient module type access. */
 /**
- * Ambient browser API typing — Tcalm Firefox Extension.
+ * Ambient browser API typing — Tcalm Browser Extension.
  *
  * Types come from @types/webextension-polyfill (the promise-based
  * `browser.*` WebExtension API as implemented by Firefox). We declare the

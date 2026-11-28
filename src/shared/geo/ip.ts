@@ -1,5 +1,5 @@
 /**
- * Optional IP-based location — Tcalm Firefox Extension.
+ * Optional IP-based location — Tcalm Browser Extension.
  *
  * Faithful port of Tcalm's geo.py IP detection, converted to an explicit
  * opt-in action:

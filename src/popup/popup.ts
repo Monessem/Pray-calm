@@ -1,5 +1,5 @@
 /**
- * Popup UI controller — Tcalm Firefox Extension.
+ * Popup UI controller — Tcalm Browser Extension.
  *
  * View-only code: it reads state (storage + background), renders, and sends
  * intent messages. No business logic lives here — scheduling, notifications

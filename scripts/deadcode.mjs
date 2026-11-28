@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Dead-code & production-readiness scanner — Tcalm Firefox Extension.
+ * Dead-code & production-readiness scanner — Tcalm Browser Extension.
  *
  * Static cross-reference audit (no deps, regex-based):
  *   1. Runtime exports (function/const/class):

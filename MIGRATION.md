@@ -1,4 +1,4 @@
-# Migration matrix — Tcalm (Python daemon) → Tcalm for Firefox
+# Migration matrix — Tcalm (Python daemon) → Tcalm Browser Extension
 
 This document maps every component of the original
 [Tcalm](https://github.com/abod8639/Tcalm) (v1.1.0, MIT) to its Firefox
@@ -8,7 +8,7 @@ why. Where a capability cannot exist inside a WebExtension, the closest
 
 ## Component matrix
 
-| # | Original Tcalm component | Firefox extension equivalent | Implementation decision | Reason |
+| # | Original Tcalm component | Tcalm browser extension equivalent | Implementation decision | Reason |
 | --- | --- | --- | --- | --- |
 | 1 | `tcalm` CLI entrypoint (`tcalm start/stop/status/list/test`) | Toolbar popup + options page | Port the *features*, not the CLI: status/list live in the popup, configuration in the options page, `tcalm test` became the "test notification / test media pause" buttons | Extensions have no CLI surface; the browser action is the natural entrypoint |
 | 2 | `daemon.py` main loop with `time.sleep(15)` chunks | `browser.alarms` event-driven scheduler (`background/scheduler.ts`) | Replace loops with one-shot alarms per prayer + maintenance alarms | MV3 background pages suspend; a sleeping loop is impossible. Alarms persist across restarts and wake the page exactly when needed |

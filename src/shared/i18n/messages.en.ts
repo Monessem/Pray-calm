@@ -1,5 +1,5 @@
 /**
- * English message catalog — Tcalm Firefox Extension.
+ * English message catalog — Tcalm Browser Extension.
  *
  * Canonical UI strings. The build script derives dist/_locales/en/messages.json
  * from this module, so Firefox-native localization and the runtime
@@ -12,7 +12,7 @@ export const MESSAGES_EN: Record<string, string> = {
   // --- Extension identity (also used by manifest via _locales) ---
   name: 'Tcalm — Prayer Times & Media Pause',
   description:
-    'Islamic prayer times with notifications and automatic media pause in Firefox tabs. Offline, private, English & العربية.',
+    'Islamic prayer times with notifications and automatic media pause in browser tabs. Offline, private, English & العربية.',
   actionTitle: 'Tcalm — prayer times',
   commandOpenPopup: 'Open the Tcalm popup',
 
@@ -55,7 +55,7 @@ export const MESSAGES_EN: Record<string, string> = {
 
   // --- Notifications (Tcalm originals; {time} added in v1.0.6) ---
   notify_title: 'It is now time for {prayer} prayer',
-  notify_body_media: '{time} — media in Firefox tabs has been paused (Tcalm)',
+  notify_body_media: '{time} — media in browser tabs has been paused (Tcalm)',
   notify_body_plain: '{time} — Tcalm prayer time reminder',
   notify_pre_title: '{prayer} in {minutes} minutes',
   notify_pre_body: 'Prayer time: {time}.',
@@ -176,14 +176,14 @@ export const MESSAGES_EN: Record<string, string> = {
     '0 = media stays paused until you press play again yourself (Tcalm default). Above 0: media stays paused for the duration, then Tcalm resumes only what it paused itself.',
   options_mediaPermission: 'Site access permission',
   options_mediaGrant: 'Grant access to all sites',
-  options_mediaGranted: 'Granted — Tcalm can pause media in Firefox tabs.',
+  options_mediaGranted: 'Granted — Tcalm can pause media in browser tabs.',
   options_mediaNotGranted:
     'Not granted — Tcalm cannot pause media until you grant site access. You can revoke it anytime in Firefox Add-ons settings.',
   options_mediaPermissionMissing:
     '⚠ Media pause needs the site access permission first — grant it below, then test again.',
   options_openSetup: 'Permission setup',
   options_mediaLimitation:
-    'Note: a Firefox extension can pause media playing inside Firefox tabs — including custom players that keep their element off-page (SoundCloud) and Web Audio sites. It cannot pause desktop apps like Spotify or VLC — that requires Tcalm’s desktop daemon.',
+    'Note: a browser extension can pause media playing inside Firefox tabs — including custom players that keep their element off-page (SoundCloud) and Web Audio sites. It cannot pause desktop apps like Spotify or VLC — that requires Tcalm’s desktop daemon.',
   options_testMedia: 'Test media pause',
   options_resumeMedia: 'Resume paused media',
   options_mediaResumeNote:
@@ -237,7 +237,7 @@ export const MESSAGES_EN: Record<string, string> = {
   onboarding_permCoreNote: 'Required — granted automatically at install.',
   onboarding_permMedia: 'Pause media at prayer time',
   onboarding_permMediaNote:
-    'Optional — lets Tcalm pause video/audio playing in Firefox tabs. Needs access to all sites.',
+    'Optional — lets Tcalm pause video/audio playing in browser tabs. Needs access to all sites.',
   onboarding_permIp: 'Location via IP',
   onboarding_permIpNote:
     'Optional — one request to ipwho.is to estimate your city when you press the button. Nothing is sent otherwise.',

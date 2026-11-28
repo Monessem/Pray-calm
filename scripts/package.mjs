@@ -1,5 +1,5 @@
 /**
- * Packaging — Tcalm Firefox Extension.
+ * Packaging — Tcalm Browser Extension.
  *
  * 1. Runs a clean build (dist/).
  * 2. Zips dist/ into the extension XPI (manifest.json at the ZIP root).

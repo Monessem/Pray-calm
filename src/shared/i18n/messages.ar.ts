@@ -1,5 +1,5 @@
 /**
- * Arabic message catalog — Tcalm Firefox Extension.
+ * Arabic message catalog — Tcalm Browser Extension.
  *
  * Notification strings and calculation-method names are carried over from
  * the original Tcalm project (tcalm_core/i18n.py). The key set must exactly
@@ -9,7 +9,7 @@ export const MESSAGES_AR: Record<string, string> = {
   // --- Extension identity ---
   name: 'Tcalm — مواقيت الصلاة وإيقاف الوسائط',
   description:
-    'مواقيت الصلاة مع إشعارات وإيقاف تلقائي للوسائط في تبويبات فايرفوكس. يعمل دون اتصال ويحترم الخصوصية، بالعربية والإنجليزية.',
+    'مواقيت الصلاة مع إشعارات وإيقاف تلقائي للوسائط في تبويبات المتصفح. يعمل دون اتصال ويحترم الخصوصية، بالعربية والإنجليزية.',
   actionTitle: 'Tcalm — مواقيت الصلاة',
   commandOpenPopup: 'فتح نافذة Tcalm المنبثقة',
 
@@ -52,7 +52,7 @@ export const MESSAGES_AR: Record<string, string> = {
 
   // --- الإشعارات (نصوص Tcalm الأصلية مع إضافة الوقت في v1.0.6) ---
   notify_title: 'حان الآن موعد أذان {prayer}',
-  notify_body_media: '{time} — تم إيقاف الوسائط مؤقتاً في تبويبات فايرفوكس (Tcalm)',
+  notify_body_media: '{time} — تم إيقاف الوسائط مؤقتاً في تبويبات المتصفح (Tcalm)',
   notify_body_plain: '{time} — تذكير بموعد الصلاة',
   notify_pre_title: '{prayer} بعد {minutes} دقيقة',
   notify_pre_body: 'موعد الصلاة: {time}.',
@@ -161,7 +161,7 @@ export const MESSAGES_AR: Record<string, string> = {
   options_sectionMedia: 'إيقاف الوسائط',
   options_media: 'إيقاف الوسائط عند وقت الصلاة',
   options_mediaScope: 'النطاق',
-  options_mediaScope_all: 'جميع تبويبات فايرفوكس',
+  options_mediaScope_all: 'جميع تبويبات المتصفح',
   options_mediaScope_allowlist: 'المواقع المسموح بها فقط',
   options_mediaSites: 'المواقع المسموح بها',
   options_mediaSitesHint:
@@ -174,14 +174,14 @@ export const MESSAGES_AR: Record<string, string> = {
     '0 = تبقى الوسائط متوقفة حتى تعيد تشغيلها بنفسك (الافتراضي في Tcalm). أكبر من 0: تبقى متوقفة للمدة المحددة ثم يعيد Tcalm تشغيل ما أوقفه هو فقط.',
   options_mediaPermission: 'إذن الوصول إلى المواقع',
   options_mediaGrant: 'منح الوصول إلى جميع المواقع',
-  options_mediaGranted: 'تم المنح — يمكن لـ Tcalm إيقاف الوسائط في تبويبات فايرفوكس.',
+  options_mediaGranted: 'تم المنح — يمكن لـ Tcalm إيقاف الوسائط في تبويبات المتصفح.',
   options_mediaNotGranted:
     'لم يُمنح — لا يستطيع Tcalm إيقاف الوسائط قبل منح إذن الوصول إلى المواقع، ويمكنك سحبه في أي وقت من إعدادات إضافات فايرفوكس.',
   options_mediaPermissionMissing:
     '⚠ إيقاف الوسائط يحتاج منح إذن الوصول إلى المواقع أولاً — امنحه أدناه ثم أعد المحاولة.',
   options_openSetup: 'إعداد الصلاحيات',
   options_mediaLimitation:
-    'ملاحظة: يستطيع امتداد فايرفوكس إيقاف الوسائط داخل تبويبات فايرفوكس — بما فيها المشغلات المخصصة التي تُبقي عنصر الصوت خارج الصفحة (مثل SoundCloud) ومواقع Web Audio، ولا يمكنه إيقاف تطبيقات سطح المكتب مثل Spotify أو VLC — ذلك يتطلب نسخة Tcalm لسطح المكتب.',
+    'ملاحظة: يستطيع إضافة المتصفح إيقاف الوسائط داخل تبويبات المتصفح — بما فيها المشغلات المخصصة التي تُبقي عنصر الصوت خارج الصفحة (مثل SoundCloud) ومواقع Web Audio، ولا يمكنه إيقاف تطبيقات سطح المكتب مثل Spotify أو VLC — ذلك يتطلب نسخة Tcalm لسطح المكتب.',
   options_testMedia: 'تجربة إيقاف الوسائط',
   options_resumeMedia: 'استئناف الوسائط المتوقفة',
   options_mediaResumeNote:
@@ -203,7 +203,7 @@ export const MESSAGES_AR: Record<string, string> = {
   onboarding_title: 'مرحباً بك في Tcalm',
   onboarding_tagline: 'مواقيت صلاة هادئة، داخل فايرفوكس مباشرة',
   onboarding_intro:
-    'يعرض Tcalm مواقيت الصلاة ويُذكّرك عند دخول الوقت، ويمكنه إيقاف الوسائط المشغّلة تلقائياً في تبويبات فايرفوكس. كل الحسابات تتم محلياً — بياناتك لا تغادر جهازك أبداً.',
+    'يعرض Tcalm مواقيت الصلاة ويُذكّرك عند دخول الوقت، ويمكنه إيقاف الوسائط المشغّلة تلقائياً في تبويبات المتصفح. كل الحسابات تتم محلياً — بياناتك لا تغادر جهازك أبداً.',
   onboarding_step1: 'الترحيب',
   onboarding_step2: 'الموقع',
   onboarding_step3: 'الصلاحيات',
@@ -215,13 +215,13 @@ export const MESSAGES_AR: Record<string, string> = {
     'مواقيت الصلاة الخمسة تُحسب على جهازك، مع تنبيه وصوت عند دخول الوقت.',
   onboarding_featMedia: 'إيقاف الوسائط وقت الصلاة',
   onboarding_featMediaNote:
-    'الصوت والفيديو المشغّل في تبويبات فايرفوكس يتوقف وقت الصلاة — ويعود من بعد ذلك.',
+    'الصوت والفيديو المشغّل في تبويبات المتصفح يتوقف وقت الصلاة — ويعود من بعد ذلك.',
   onboarding_featPrivacy: 'خصوصية وعمل دون اتصال',
   onboarding_featPrivacyNote:
     'لا حسابات ولا تتبّع ولا جمع بيانات — كل الحسابات تتم محلياً دائماً.',
   onboarding_platformsTitle: 'يعمل أينما تشاهد وتستمع',
   onboarding_platformsNote:
-    '…وأي موقع آخر يشغّل صوتاً أو فيديو داخل تبويبات فايرفوكس.',
+    '…وأي موقع آخر يشغّل صوتاً أو فيديو داخل تبويبات المتصفح.',
   onboarding_locationTitle: 'أين تُحسب مواقيت الصلاة؟',
   onboarding_locationNote:
     'طريقة الحساب تتبع اعتماد دولتك، ويمكنك تغيير كل ذلك في أي وقت من الإعدادات.',
@@ -234,7 +234,7 @@ export const MESSAGES_AR: Record<string, string> = {
   onboarding_permCoreNote: 'أساسية — تُمنح تلقائياً عند التثبيت.',
   onboarding_permMedia: 'إيقاف الوسائط عند وقت الصلاة',
   onboarding_permMediaNote:
-    'اختيارية — تتيح لـ Tcalm إيقاف الفيديو/الصوت المشغّل في تبويبات فايرفوكس، وتحتاج الوصول إلى جميع المواقع.',
+    'اختيارية — تتيح لـ Tcalm إيقاف الفيديو/الصوت المشغّل في تبويبات المتصفح، وتحتاج الوصول إلى جميع المواقع.',
   onboarding_permIp: 'تحديد الموقع عبر IP',
   onboarding_permIpNote:
     'اختيارية — طلب واحد إلى ipwho.is لتقدير مدينتك عند الضغط على الزر، ولا يُرسل أي شيء خلاف ذلك.',

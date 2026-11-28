@@ -99,7 +99,7 @@ const json = countries.map((c) => [
 ]);
 
 const header = `/**
- * Country & city presets — Tcalm Firefox Extension.
+ * Country & city presets — Tcalm Browser Extension.
  *
  * World database: ${countries.length} countries, ${cityCount} cities, bilingual
  * (en/ar) names, coordinates, country-suggested calculation method and

@@ -1,5 +1,5 @@
 /**
- * Shared domain types — Tcalm Firefox Extension.
+ * Shared domain types — Tcalm Browser Extension.
  *
  * These types are the single source of truth for data that crosses module
  * boundaries (storage <-> scheduler <-> UI). Pure data shapes only; no

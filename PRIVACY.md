@@ -1,4 +1,4 @@
-# Privacy — Tcalm Firefox Extension
+# Privacy — Tcalm for browsers
 
 **Summary: prayer times are computed on your device. The extension sends
 nothing anywhere unless you explicitly press the one button that does.**

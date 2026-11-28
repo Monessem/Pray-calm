@@ -1,5 +1,5 @@
 /**
- * Notification service — Tcalm Firefox Extension.
+ * Notification service — Tcalm Browser Extension.
  *
  * Firefox-native replacement for Tcalm's notify-send / osascript calls.
  * Titles and bodies are localized (carried over from Tcalm's i18n

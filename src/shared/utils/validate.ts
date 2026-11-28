@@ -1,5 +1,5 @@
 /**
- * Input validation helpers — Tcalm Firefox Extension.
+ * Input validation helpers — Tcalm Browser Extension.
  *
  * Every value that crosses a trust boundary (imported files, message
  * payloads, storage contents) passes through these before use.

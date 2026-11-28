@@ -1,5 +1,5 @@
 /**
- * Prayer time engine — Tcalm Firefox Extension.
+ * Prayer time engine — Tcalm Browser Extension.
  *
  * Computes, for a Gregorian calendar date and a location, the local-clock
  * hours of: fajr, sunrise, dhuhr, asr, sunset, maghrib, isha.

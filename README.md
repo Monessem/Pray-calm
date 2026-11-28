@@ -1,9 +1,9 @@
 <div align="center">
-  <a href="logo/logo.png">
-    <img src="logo/logo.png" width="128" alt="Tcalm for Firefox Logo" />
+  <a href="assets/logo/logo.png">
+    <img src="assets/logo/logo.png" width="128" alt="Tcalm for browsers Logo" />
   </a>
 
-  <h1>Tcalm for Firefox</h1>
+  <h1>Tcalm for browsers</h1>
 
   <p>
     <strong>Peaceful prayer reminders and automatic media pause — right inside your browser.</strong><br/>
@@ -34,7 +34,8 @@
 <a id="english"></a>
 
 <div align="center">
-  <img src="assets/images/image.png" width="500" alt="Tcalm for Firefox Popup Preview" />
+  <img src="assets/images/image.png" width="400" alt="Tcalm Browser Extension Popup Preview" />
+
   <br/>
     <p>
     <a href="https://addons.mozilla.org/en-US/firefox/addon/tcalm-prayer-times-media-pause/"><img src="https://img.shields.io/badge/Get_it_on-Firefox_Add--ons-FF7139?style=for-the-badge&logo=firefox&logoColor=white" alt="Install on Firefox Add-ons" height="36" /></a>
@@ -48,18 +49,18 @@
 
 ## What Does Tcalm Do?
 
-When you are watching a video, listening to music, or working in Firefox, it is easy to lose track of time. **Tcalm** quietly watches the clock for you and helps you step away for prayer without distraction:
+When you are watching a video, listening to music, or working in your browser, it is easy to lose track of time. **Tcalm** quietly watches the clock for you and helps you step away for prayer without distraction:
 
 1. **Shows Today's Prayer Times** — Click the golden mosque icon in your toolbar (or press `Alt+Shift+P`) anytime to see all five prayers, sunrise, the Hijri date, and a live countdown to the next prayer.
 2. **Reminds You on Time** — Sends a clean notification when prayer time arrives (with an optional soft chime and an early reminder before the Adhan if you want).
-3. **Pauses Your Media Automatically** — If enabled, Tcalm automatically pauses videos, podcasts, or music playing in your Firefox tabs when prayer time starts — and can even resume them when you finish.
+3. **Pauses Your Media Automatically** — If enabled, Tcalm automatically pauses videos, podcasts, or music playing in your browser tabs when prayer time starts — and can even resume them when you finish.
 
 ---
 
 ## Why You'll Love It
 
 - **Works Without Internet:** Prayer times are calculated right on your device. No internet connection is needed for daily use.
-- **Pause & Auto-Resume:** Works across YouTube, Netflix, Spotify Web, SoundCloud, Apple Music, Anghami, Deezer, Shahid, and virtually any video or audio player in a Firefox tab.
+- **Pause & Auto-Resume:** Works across YouTube, Netflix, Spotify Web, SoundCloud, Apple Music, Anghami, Deezer, Shahid, and virtually any video or audio player in a browser tab.
   - *Single Pause (Default):* Pauses your media once so you can resume whenever you are ready.
   - *Hold Mode:* Keeps media paused for a set number of minutes, then automatically resumes only what Tcalm paused.
   - *Your Choice of Sites:* Apply it to all tabs or only specific websites you choose.
@@ -74,8 +75,8 @@ When you are watching a video, listening to music, or working in Firefox, it is 
 Tcalm is built to respect your privacy completely:
 
 - **No accounts, no ads, no tracking, no analytics.**
-- **Your data stays on your device.** Your location and preferences are saved locally in Firefox and are never sent anywhere.
-- **Location is your choice:** Pick a city from the built-in offline list, enter coordinates, or optionally use Firefox location / one-click IP lookup (the only optional feature that contacts an external service).
+- **Your data stays on your device.** Your location and preferences are saved locally in your browser and are never sent anywhere.
+- **Location is your choice:** Pick a city from the built-in offline list, enter coordinates, or optionally use browser location / one-click IP lookup (the only optional feature that contacts an external service).
 
 For full details, see [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
 
@@ -83,8 +84,8 @@ For full details, see [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
 
 ## What It Can & Cannot Pause
 
-- **What it pauses:** Any video or audio playing inside **Firefox tabs** (YouTube, streaming sites, web music players, podcasts, etc.).
-- **What it cannot pause:** Separate desktop apps outside Firefox (such as the Spotify desktop app, VLC, or system media). If you want system-wide media pausing on Linux or macOS, check out the original [Tcalm desktop app](https://github.com/abod8639/Tcalm).
+- **What it pauses:** Any video or audio playing inside **browser tabs** (YouTube, streaming sites, web music players, podcasts, etc.).
+- **What it cannot pause:** Separate desktop apps outside your browser (such as the Spotify desktop app, VLC, or system media). If you want system-wide media pausing on Linux or macOS, check out the original [Tcalm desktop app](https://github.com/abod8639/Tcalm).
 
 ---
 
@@ -122,8 +123,8 @@ For full step-by-step instructions, read **[INSTALL.md](INSTALL.md)**.
 ## Quick Troubleshooting
 
 - **Prayer times are off by 1 hour:** Open Tcalm **Settings → Location → Timezone** and make sure it matches your city (or is set to Auto with the right computer clock).
-- **No notifications appear:** Check that Firefox is allowed to show notifications in your computer's settings and that "Do Not Disturb" is turned off.
-- **Media didn't pause:** Open Tcalm **Settings → Media pause** and make sure you clicked **Grant access** so Firefox allows Tcalm to pause tabs. You can test it anytime with the **Test media pause** button.
+- **No notifications appear:** Check that your browser is allowed to show notifications in your computer's settings and that "Do Not Disturb" is turned off.
+- **Media didn't pause:** Open Tcalm **Settings → Media pause** and make sure you clicked **Grant access** so your browser allows Tcalm to pause tabs. You can test it anytime with the **Test media pause** button.
 - **Need help?** Open **Settings → Diagnostics** and click **Copy for support** to copy a clean, safe diagnostic summary you can share when reporting an issue.
 
 ---
@@ -158,4 +159,4 @@ npm run package
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE).
 
-Inspired by [Tcalm](https://github.com/abod8639/Tcalm) by Abdelrahman, with the Firefox extension developed by **Mohamed Naseem**.
+Inspired by [Tcalm](https://github.com/abod8639/Tcalm) by Abdelrahman, with the browser extension developed by **Mohamed Naseem**.

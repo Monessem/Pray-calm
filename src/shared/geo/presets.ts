@@ -1,5 +1,5 @@
 /**
- * Country & city presets — Tcalm Firefox Extension.
+ * Country & city presets — Tcalm Browser Extension.
  *
  * World database: 194 countries, 593 cities, bilingual
  * (en/ar) names, coordinates, country-suggested calculation method and

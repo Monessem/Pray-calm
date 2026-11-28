@@ -1,5 +1,5 @@
 /**
- * Persistent diagnostics — Tcalm Firefox Extension.
+ * Persistent diagnostics — Tcalm Browser Extension.
  *
  * v1.0.4 lesson: three support rounds ("popup does not open") were spent
  * blind to what actually happened inside the user's browser, because

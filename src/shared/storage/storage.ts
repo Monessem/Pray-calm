@@ -1,5 +1,5 @@
 /**
- * Typed storage access layer — Tcalm Firefox Extension.
+ * Typed storage access layer — Tcalm Browser Extension.
  *
  * Thin, typed wrappers over browser.storage.local. Every read normalizes
  * through the validation layer, so corrupted or hand-edited storage can

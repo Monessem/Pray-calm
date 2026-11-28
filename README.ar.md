@@ -1,8 +1,8 @@
 <div dir="rtl">
 
 <div align="center">
-  <a href="logo/logo.png">
-    <img src="logo/logo.png" width="128" alt="Tcalm for Firefox Logo" />
+  <a href="assets/logo/logo.png">
+    <img src="assets/logo/logo.png" width="128" alt="Tcalm for browsers" />
   </a>
 
   <h1>إضافة Tcalm للمتصفح</h1>
@@ -34,7 +34,7 @@
 ---
 
 <div align="center">
-  <img src="assets/images/image.png" width="720" alt="معاينة نافذة إضافة Tcalm" />
+  <img src="assets/images/image.png" width="400" alt="معاينة نافذة إضافة Tcalm" />
 
   <br/>
     <p>
