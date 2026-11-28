@@ -22,28 +22,7 @@ pause your desktop media, this extension brings the same idea to the browser:
 **prayer times computed locally, notifications at prayer time, and supported
 HTML5 media in Firefox tabs paused while you pray.**
 
-```
-┌──────────────────────────────────────────┐
-│ Tcalm            Active          ⚙ [ON]  │
-├──────────────────────────────────────────┤
-│            NEXT PRAYER                   │
-│            Dhuhr                         │
-│            12:49 PM      in 2h 17m       │
-├──────────────────────────────────────────┤
-│ Monday 21 September 2026                 │
-│ 10 Rabiʻ I 1448 AH                       │
-│ Cairo, Egypt                             │
-│ ⏱ 10:32 AM                               │
-├──────────────────────────────────────────┤
-│ TODAY'S PRAYERS                          │
-│ Fajr      5:14 AM            Passed      │
-│ Sunrise   6:40 AM                        │
-│ Dhuhr     12:49 PM              Next     │
-│ Asr       4:19 PM                        │
-│ Maghrib   6:57 PM                        │
-│ Isha      8:15 PM                        │
-└──────────────────────────────────────────┘
-```
+![Tcalm Screenshot](assets/images/image.png)
 
 _Times shown in the default 12-hour format; switch to 24-hour in
 Settings → General → Time format._
